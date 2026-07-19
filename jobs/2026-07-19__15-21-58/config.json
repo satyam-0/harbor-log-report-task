@@ -1,0 +1,9 @@
+{
+    "job_name": "2026-07-19__15-21-58",
+    "n_concurrent_trials": 1,
+    "tasks": [
+        {
+            "path": "log-report"
+        }
+    ]
+}
